@@ -762,6 +762,12 @@ def render_partners():
         <p>Blossom Bloemisterij aan de Turfmarkt in Den Haag maakt boeketten, bruidswerk en rouwstukken en bezorgt in Den Haag en omgeving, ook op een uitvaartlocatie.</p>
         <a class="out" href="https://blossombloemisterij.nl/rouwbloemen/" rel="noopener" target="_blank">Rouwbloemen bezorgen Den Haag</a>
       </div>
+      <div class="partner">
+        <p class="role">Kapper</p>
+        <h3>Hairview</h3>
+        <p>Hairview is een kapsalon voor knippen, kleuren en stylen.</p>
+        <a class="out" href="https://www.hairview.nl/haar-kleuren/" rel="noopener" target="_blank">Haar kleuren</a>
+      </div>
     </div>
 
     <p class="partner-note">Interesse in een vermelding of samenwerking? Voorstellen kunnen worden gestuurd naar <a href="mailto:info@bal-herenkleding.nl">info@bal-herenkleding.nl</a>. Partners worden alleen opgenomen wanneer ze aansluiten bij het onderwerp van het platform.</p>
